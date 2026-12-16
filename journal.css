@@ -1,0 +1,113 @@
+.il-journal {
+  color: #314c42;
+  background: #fffef9;
+  border: 1px solid #e4e6d9;
+  border-radius: 20px;
+  padding: clamp(16px, 3vw, 30px);
+  font:
+    1rem/1.6 'DM Sans',
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.il-journal h2 {
+  margin: 0;
+  font:
+    500 1.65rem 'Lora',
+    serif;
+}
+.il-journal p {
+  margin: 0.55rem 0 1rem;
+  color: inherit;
+}
+.il-journal textarea {
+  display: block;
+  resize: vertical;
+  min-height: 9rem;
+  width: 100%;
+  box-sizing: border-box;
+  background: #f9f9f2;
+  color: inherit;
+  font:
+    1.05rem/1.8 'Lora',
+    serif;
+  padding: 1rem;
+  border: 1px solid #bccbbd;
+  border-radius: 14px;
+}
+.il-journal textarea::placeholder {
+  color: #627568;
+}
+.il-journal small {
+  display: block;
+  font-size: 0.875rem;
+  color: #52695f;
+  margin-bottom: 0.75rem;
+}
+.il-journal :focus-visible {
+  outline: 3px solid #39745e;
+  outline-offset: 3px;
+}
+.il-journal details {
+  border-top: 1px solid #e2e8de;
+  padding: 0.35rem 0;
+}
+.il-journal summary {
+  cursor: pointer;
+  padding: 0.6rem 0;
+  font-weight: 600;
+}
+.il-journal .il-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.9rem 0;
+}
+.il-journal :is(button, select) {
+  border-radius: 24px;
+  background: #e9efe5;
+  color: #334e42;
+  padding: 0.65rem 1rem;
+  font:
+    500 1rem/1.35 'DM Sans',
+    sans-serif;
+  border: 1px solid transparent;
+  cursor: pointer;
+  min-height: 44px;
+  max-width: 100%;
+}
+.il-journal .il-save {
+  background: #416451;
+  color: #fff;
+}
+.il-journal button:hover {
+  border-color: #698a77;
+}
+.il-journal .il-response {
+  font:
+    1.1rem/1.6 'Lora',
+    serif;
+}
+.il-journal .il-list p {
+  white-space: pre-wrap;
+}
+.il-journal .il-list summary {
+  font-weight: 400;
+}
+.il-journal .il-list {
+  max-height: 50vh;
+  overflow: auto;
+  padding: 0 0.3rem;
+}
+.il-journal .il-status:empty,
+.il-journal .il-response:empty {
+  margin: 0;
+}
+.il-backup input[type=password] {
+  display: block;
+  width: 100%;
+  max-width: 32rem;
+  border: 1px solid #879d8e;
+  padding: 10px 12px;
+  border-radius: 12px;
+  margin: 4px 0 12px;
+}

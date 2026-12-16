@@ -1,0 +1,22 @@
+.canopy {
+  position: relative;
+  background: linear-gradient(#e9f2ee, #faf4db 77%, #edf1df);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.canopy > svg { display: block; width: 100%; }
+.canopy button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px #4e48282b;
+  background: #fffef4ed;
+}
+.crossings { display:flex; flex-wrap:wrap; gap:6px; }
+.crossings button { padding:10px 12px; border-radius:22px; background:#edf1e9; }
+.canopy button[aria-pressed=true], .crossings button[aria-pressed=true] { background:#385c47; color:white; }
+#limb h3 { margin: 14px 0 6px; }
+#limb p { margin: 6px 0 10px; }
+.vignette:not(:empty) { margin-top:12px; padding:14px; background:#faf5e8; border-radius:14px; font: 500 16px/1.6 Lora,serif; }

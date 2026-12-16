@@ -1,0 +1,28 @@
+{
+  "name": "idle-life",
+  "version": "1.8.0",
+  "description": "An offline lakeside game about rest, reflection and small choices.",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite",
+    "build": "vite build && node offline.mjs",
+    "build:pages": "vite build --base=/A-Lake-Between-Days/ --outDir dist-pages && node offline.mjs dist-pages",
+    "preview": "vite preview",
+    "e2e": "npm run build && playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/lora": "^5.3.1",
+    "@playwright/test": "^1.66.0",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "lucide": "^1.92.0"
+  },
+  "private": true
+}
